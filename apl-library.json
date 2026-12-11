@@ -1,0 +1,20 @@
+{
+  "name": "dimorphite_dl",
+  "package": "dimorphite_dl",
+  "version": "1.0.0",
+  "title": "مكتبة dimorphite_dl للغة APL",
+  "description": "مكتبة dimorphite_dl للغة APL. كلمات عربية للغة APL تلف حزمة dimorphite_dl.",
+  "entry": "dimorphite_dl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dimorphite_dl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dimorphite_dl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dimorphite_dl"
+}
